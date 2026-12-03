@@ -9,6 +9,7 @@ Given a target gate and a tolerance ε, cyclosynth returns a circuit within diam
 
 This code base implements the algorithm of [Morisaki et al.](https://arxiv.org/abs/2510.05816), and extends it to the Clifford+√T gate set.
 Typical runtimes are about a half second at ε=`1e-10` (for Clifford+T).
+The paper associated with this implementation and its performance synthesizing targets to the Clifford+√T gate set can be [found here](https://arxiv.org/abs/2609.16659).
 
 ## Install
 
